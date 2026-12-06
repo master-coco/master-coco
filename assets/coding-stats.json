@@ -1,20 +1,20 @@
 {
   "codechef": {
-    "fetchedAt": "2026-12-05T06:52:56+05:30",
+    "fetchedAt": "2026-12-06T06:04:13+05:30",
     "solved": 988
   },
   "github": {
-    "fetchedAt": "2026-12-05T06:52:56+05:30",
+    "fetchedAt": "2026-12-06T06:04:13+05:30",
     "public_repos": 19
   },
   "leetcode": {
     "badges": 49,
     "easy": 335,
-    "fetchedAt": "2026-12-05T06:52:56+05:30",
+    "fetchedAt": "2026-12-06T06:04:13+05:30",
     "hard": 188,
-    "medium": 596,
-    "ranking": 25140,
-    "solved": 1119
+    "medium": 597,
+    "ranking": 25106,
+    "solved": 1120
   },
   "streaks": {
     "anchors": {
@@ -27,8 +27,8 @@
         "2026-10-13"
       ]
     },
-    "codechef": 1185,
-    "date": "2026-12-05",
-    "leetcode": 1010
+    "codechef": 1186,
+    "date": "2026-12-06",
+    "leetcode": 1011
   }
 }
